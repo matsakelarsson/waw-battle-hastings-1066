@@ -68,8 +68,9 @@ const SPACING = 6;                       // min between the heads of successive 
 const DEPLOY_AT = minutes('08:50');      // the lines face each other (time-of-day.md 6)
 let marchIx = 0;
 /** The march: out of the camp, along the road, to a slot on Telham; then down to `formedAt` by 08:50. */
-function march(halt, formedAt, face, fr, dp, men) {
-  const k = marchIx++, start = minutes('05:38') + k * SPACING;
+function march(halt, formedAt, face, fr, dp, men, order = null) {
+  const k = order ?? marchIx; marchIx++;
+  const start = minutes('05:38') + k * SPACING;
   const colDepth = Math.max(120, Math.min(600, men / 12));
   // In camp by the castle until its turn (the camp's layout is not known: a grid of 130 m north of the town).
   const camp = off([0.5770, 50.8640], ((k % 4) - 1.5) * 130, -Math.floor(k / 4) * 130);
@@ -96,6 +97,7 @@ function day(kind, div, over = [], sAt = null) {
   const dp = { A: 4, F: 6, H: 11 }[kind];
   const base = {
     A: [
+      ['08:56', F(s, A_D), nf, null, null, 'moving'],
       ['09:00', F(s, 110), nf, null, null, 'engaged', 'Archers and crossbowmen open on the shield wall at the third hour (Poitiers p. 133; Jumièges, John of Worcester: "ab hora diei tertia"; B5).'],
       ['09:25', F(s, 110), nf, null, null, 'engaged'],
       ['09:40', F(s, 300), nf, null, null, 'formed', 'Back through the foot as the armoured men go up (Poitiers p. 133; sketch).'],
@@ -140,11 +142,15 @@ function day(kind, div, over = [], sAt = null) {
 const drop = (...ts) => Object.assign([], { drop: ts });
 
 // The march order and Telham slots: Bretons, Normans, French; archers, foot, horse; the clergy and baggage last.
+// On the left and right the archers take the horse's place in the march and at Hechelande, and the horse
+// the archers', so that no column passes through one already halted and the three lines going down to their
+// places (archers nearest the English) do not cross.
+const SLOT_SWAP = { 0: 2, 2: 0, 7: 9, 9: 7 };
 function norman(id, name, short, type, echelon, men, cmd, div, kind, fr, dp, dayPts, note) {
   const [s] = DIV[div], k = marchIx;
   const d0 = { A: A_D, F: F_D, H: H_D, D: H_D + 50 }[kind];
   const at = F(id === 'nor-beaumont' ? 700 : s, d0);
-  const pts = march(slot(k), at, NF(s), fr, dp, men);
+  const pts = march(slot(SLOT_SWAP[k] ?? k), at, NF(s), fr, dp, men, SLOT_SWAP[k] ?? k);
   pts[0][6] = note;
   return U(id, 'nor', name, short, type, echelon, men, cmd, [...pts, ...dayPts]);
 }
@@ -153,12 +159,14 @@ function norman(id, name, short, type, echelon, men, cmd, div, kind, fr, dp, day
 norman('nor-left-archers', 'Breton archers', 'Breton archers', 'infantry', 'battalion', 450, null, 'L', 'A', 250, 4, day('A', 'L', [
   drop('09:40'), ['09:40', F(75, 320), NF(75), null, null, 'formed'],
   ['10:46', F(75, 320), NF(75), null, null, 'routed', 'Swept away in the flight of the left (Poitiers p. 133).'],
-  ['10:56', F(-10, 500), NF(75) - 180, 250, 20, 'routed'],
+  ['10:56', F(-80, 420), NF(75) - 180, 150, 20, 'routed'],
+  ['10:59', F(-80, 420), NF(75), null, null, 'routed'],
   ['11:10', F(75, 320), NF(75), 250, 4, 'formed'],
 ]), 'The left division, Bretons and the other auxiliaries: its archers in front, two deep in open order (Poitiers p. 132; forces.md 4.1). In camp at Hastings before the march (B1).');
 norman('nor-left-foot', 'Breton foot (Bretons, Manceaux, Angevins, Poitevins)', 'Breton foot', 'infantry', 'regiment', 900, null, 'L', 'F', 220, 6, day('F', 'L', [
   ['10:45', F(75, 40), NF(75), null, null, 'routed', 'The Bretons, horse and foot, break and run down the slope, and most of the line gives way with them (Poitiers pp. 133-134; B7). Time an estimate.', 800],
-  ['10:55', F(75, 460), NF(75) - 180, 260, 20, 'routed', 'Into the wet valley floor (Wace\'s "fosse", late; sketch).'],
+  ['10:55', F(75, 470), NF(75) - 180, 140, 30, 'routed', 'Into the wet valley floor (Wace\'s "fosse", late; sketch).'],
+  ['10:58', F(75, 470), NF(75), null, null, 'routed'],
   ['11:08', F(75, 390), NF(75), 220, 6, 'formed', 'Rallied once the duke has shown himself alive (B8).'],
   ['11:20', F(75, 390), NF(75), null, null, 'moving'],
   ['11:32', F(75, 40), NF(75), null, null, 'engaged', 'The renewed attacks of all three divisions (B11).'],
@@ -166,7 +174,8 @@ norman('nor-left-foot', 'Breton foot (Bretons, Manceaux, Angevins, Poitevins)', 
 ]), 'The Breton foot, behind their archers.');
 norman('nor-left-horse', 'Breton horse (Alan the Red?, Aimeri of Thouars)', 'Breton horse', 'cavalry', 'regiment', 450, 'alan', 'L', 'H', 220, 11, day('H', 'L', [
   ['10:44', F(75, contact(11)), NF(75), null, null, 'routed', 'The Breton horse turn first (Poitiers p. 133).', 400],
-  ['10:54', F(75, 520), NF(75) - 180, 200, 30, 'routed'],
+  ['10:54', F(75, 600), NF(75) - 180, 140, 40, 'routed'],
+  ['10:56', F(75, 600), NF(75), null, null, 'routed'],
   ['11:06', F(75, 450), NF(75), 220, 11, 'formed', 'Rallied (B8).'],
   ['11:20', F(75, 450), NF(75), null, null, 'moving'],
   ['11:32', F(75, contact(11)), NF(75), null, null, 'engaged'],
@@ -184,9 +193,9 @@ const duke = norman('nor-duke', "The duke's household (papal banner)", 'Duke Wil
   ['11:06', F(170, 260), NF(170), null, null, 'formed'],
   ['11:20', F(430, 150), NF(430), null, null, 'formed', 'Back behind the centre (sketch).'],
   ['15:30', F(430, 150), NF(430), null, null, 'moving'],
-  ['15:40', F(420, 40), NF(420), null, null, 'engaged', 'Three horses killed under him in the day (Poitiers p. 136); the Carmen has him fight on foot and Eustace give him his horse (B13).'],
+  ['15:40', F(420, 26), NF(420), null, null, 'engaged', 'Three horses killed under him in the day (Poitiers p. 136); the Carmen has him fight on foot and Eustace give him his horse (B13).'],
   ['16:55', F(450, 25), NF(450), null, null, 'engaged'],
-  ['17:05', F(460, -20), NF(460), null, null, 'formed', 'At the Standard as the English break (B14-B15).'],
+  ['17:02', F(460, -20), NF(460), null, null, 'formed', 'At the Standard as the English break (B14-B15).'],
   ['17:40', F(460, -20), NF(460), null, null, 'moving'],
   ['17:52', [0.4818, 50.9266], 340, null, null, 'engaged', 'At the Malfosse he will not stop: he orders Eustace back and "invadens protrivit adversarios" (attacking, crushed the enemy: Poitiers pp. 137-138; B16).'],
   ['18:05', [0.4818, 50.9266], 340, null, null, 'formed'],
@@ -203,7 +212,7 @@ norman('nor-centre-horse', 'Norman horse (Montfort, Giffard, Tosny, Grandmesnil,
   ['15:34', F(350, contact(12)), NF(350), null, null, 'engaged'],
   drop('17:05', '17:30'),
   ['17:05', F(350, -40), NF(350), null, null, 'engaged', 'Over the crest after the fleeing English (B15).'],
-  ['17:12', F(350, -80), 340, null, null, 'moving'],
+  ['17:12', F(350, -80), NF(350), null, null, 'moving'],
   ['17:35', [0.4840, 50.9238], 345, null, null, 'moving', 'After the English up the isthmus past Caldbec Hill (B16; sketch).'],
   ['17:45', [0.4810, 50.9272], 330, null, null, 'engaged', 'Into the steep valley and the ditches, unseen in the grass and the dusk: horses and men fall in, and nobles die there (Orderic pp. 485-486, late; Poitiers p. 137; B16).', 700],
   ['18:05', [0.4810, 50.9272], 330, null, null, 'formed'],

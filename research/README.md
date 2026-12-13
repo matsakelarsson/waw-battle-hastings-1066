@@ -33,7 +33,11 @@ header of each block lists what it fetches.
 | `geometry.mjs` | The ground and features from the above: the sea and the tidal inlets (below 4 m), the heath of the battle ridge, the wet valleys, the woods (ancient woodland), the fields and hamlets of Domesday, the streams, the ridge road, Hastings and the castle, the named hills, the Malfosse, and the modern works left out of the relief. |
 | `units.mjs` | The units and people, laid out along the English line (`s` metres along it from its west end, `d` metres forward of it), with the march from Hastings along the road; the clock is `time-of-day.md` § 6. |
 | `battle.in.yaml`, `assemble.mjs` | `battle.yaml` is made, not written by hand: `battle.in.yaml` holds everything but the generated parts (`@@EXCLUDES@@`, `@@AREAS@@`, `@@FEATURES@@`, `@@UNITS@@`, `@@PEOPLE@@`), and `node research/assemble.mjs` fills them in. |
-| `check.mjs` | What the build does not check: opposing units close with neither engaged, friendly blocks over each other, fast moves, events far from their person, units in the sea. A few overlaps remain on purpose: columns passing on the march and lines passing through each other at the attacks. |
+
+`npm run tracks` checks what the build does not: opposing units close with
+neither engaged, friendly blocks over each other, fast moves, events far from
+their person, units in the sea (from `downloads/wet.json`). Findings the
+battle means go in `check-allow.txt`, each with a reason.
 
 ## What could not be fetched
 

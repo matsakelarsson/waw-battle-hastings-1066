@@ -79,8 +79,9 @@ How each was made: `research/README.md`.
 `battle.yaml` is made by `node research/assemble.mjs` from
 `research/battle.in.yaml` and the scripts beside it; edit those, not
 `battle.yaml`. Then `node tools/terrain.mjs` (when the relief changes) and
-`npm run build`. `node research/check.mjs` lists what the build does not
-check. The rest is in `BATTLES.md`.
+`npm run build`. `npm run tracks` lists what the build does not check
+(findings the battle means are in `research/check-allow.txt`). The rest is
+in `BATTLES.md`.
 
 ## Licence
 

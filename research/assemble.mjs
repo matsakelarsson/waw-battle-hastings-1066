@@ -3,7 +3,7 @@
 // inlets, heath, wet valleys, woods, streams, the ridge road, Hastings and the
 // Domesday hamlets, the modern works left out of the relief) and @@UNITS@@ and
 // @@PEOPLE@@ from units.mjs. Needs downloads/ (fetch.sh).
-//   node research/assemble.mjs && node research/check.mjs
+//   node research/assemble.mjs && npm run tracks
 import { fileURLToPath } from 'node:url';
 import { execFileSync } from 'node:child_process';
 import { readFileSync, writeFileSync } from 'node:fs';

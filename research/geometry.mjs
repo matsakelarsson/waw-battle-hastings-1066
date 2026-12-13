@@ -160,7 +160,7 @@ for (const f of byKind('modern')) if (/Quarries|Wastewater/.test(f.properties.na
 for (const p of G.polygons(exG, 0.05, 15)) excludes.push(`      - { name: "Modern work", polygon: ${flat(p[0])}, source: "OpenStreetMap (ODbL): railways, trunk and main roads, cuttings, embankments, dams, ponds and reservoirs, quarries and works (notes/osm-features.geojson), on a 20 m grid", why: "Made after 1066 and filled in from the ground round it (topography.md 12); the abbey's terrace is too slight to tell from its surroundings at this smoothing" }`);
 
 writeFileSync(here('downloads/geometry.json'), JSON.stringify({ areas, features, excludes }));
-// The sea and tidal ground as a grid, for units.mjs and check.mjs (a unit standing in water).
+// The sea and tidal ground as a grid, for units.mjs and `npm run tracks` (a unit standing in water).
 writeFileSync(here('downloads/wet.json'), JSON.stringify({ frame: FRAME, cell: G.CELL, nx: G.NX, ny: G.NY }));
 writeFileSync(here('downloads/wet.bin'), Uint8Array.from(sea, (v, c) => v || tidalG[c]));
 const ha = (g) => Math.round(g.reduce((a, b) => a + b, 0) * G.CELL * G.CELL / 1e4);

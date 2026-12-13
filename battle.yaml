@@ -455,27 +455,29 @@ units:
     echelon: battalion
     strength: 450
     track:
-      - { t: "1066-10-14T05:30", at: [0.57422, 50.864], facing: 0, frontage_m: 80, depth_m: 40, state: formed, note: "The left division, Bretons and the other auxiliaries: its archers in front, two deep in open order (Poitiers p. 132; forces.md 4.1). In camp at Hastings before the march (B1)." }
-      - { t: "1066-10-14T05:32", at: [0.57422, 50.864], facing: 0, frontage_m: 80, depth_m: 40, state: moving }
-      - { t: "1066-10-14T05:38", at: [0.5852, 50.8563], facing: 320, frontage_m: 18, depth_m: 120, state: moving }
-      - { t: "1066-10-14T05:48", at: [0.57876, 50.8611], facing: 324, frontage_m: 18, depth_m: 120, state: moving }
-      - { t: "1066-10-14T05:57", at: [0.57297, 50.86621], facing: 332, frontage_m: 18, depth_m: 120, state: moving }
-      - { t: "1066-10-14T06:07", at: [0.56822, 50.87174], facing: 334, frontage_m: 18, depth_m: 120, state: moving }
-      - { t: "1066-10-14T06:17", at: [0.56381, 50.87739], facing: 333, frontage_m: 18, depth_m: 120, state: moving }
-      - { t: "1066-10-14T06:27", at: [0.55929, 50.88299], facing: 328, frontage_m: 18, depth_m: 120, state: moving }
-      - { t: "1066-10-14T06:36", at: [0.55414, 50.88827], facing: 293, frontage_m: 18, depth_m: 120, state: moving }
-      - { t: "1066-10-14T06:46", at: [0.54503, 50.89072], facing: 290, frontage_m: 18, depth_m: 120, state: moving }
-      - { t: "1066-10-14T06:56", at: [0.53586, 50.89282], facing: 310, frontage_m: 18, depth_m: 120, state: moving }
-      - { t: "1066-10-14T07:06", at: [0.52832, 50.89686], facing: 305, frontage_m: 18, depth_m: 120, state: moving }
-      - { t: "1066-10-14T07:10", at: [0.52463, 50.89851], facing: 217, frontage_m: 18, depth_m: 120, state: moving }
-      - { t: "1066-10-14T07:16", at: [0.52255, 50.89679], facing: 305, frontage_m: 140, depth_m: 30, state: formed }
-      - { t: "1066-10-14T08:07", at: [0.52255, 50.89679], facing: 305, frontage_m: 140, depth_m: 30, state: moving }
+      - { t: "1066-10-14T05:30", at: [0.57793, 50.864], facing: 0, frontage_m: 80, depth_m: 40, state: formed, note: "The left division, Bretons and the other auxiliaries: its archers in front, two deep in open order (Poitiers p. 132; forces.md 4.1). In camp at Hastings before the march (B1)." }
+      - { t: "1066-10-14T05:44", at: [0.57793, 50.864], facing: 0, frontage_m: 80, depth_m: 40, state: moving }
+      - { t: "1066-10-14T05:50", at: [0.5852, 50.8563], facing: 320, frontage_m: 18, depth_m: 120, state: moving }
+      - { t: "1066-10-14T06:00", at: [0.57876, 50.8611], facing: 324, frontage_m: 18, depth_m: 120, state: moving }
+      - { t: "1066-10-14T06:09", at: [0.57297, 50.86621], facing: 332, frontage_m: 18, depth_m: 120, state: moving }
+      - { t: "1066-10-14T06:19", at: [0.56822, 50.87174], facing: 334, frontage_m: 18, depth_m: 120, state: moving }
+      - { t: "1066-10-14T06:29", at: [0.56381, 50.87739], facing: 333, frontage_m: 18, depth_m: 120, state: moving }
+      - { t: "1066-10-14T06:39", at: [0.55929, 50.88299], facing: 328, frontage_m: 18, depth_m: 120, state: moving }
+      - { t: "1066-10-14T06:48", at: [0.55414, 50.88827], facing: 293, frontage_m: 18, depth_m: 120, state: moving }
+      - { t: "1066-10-14T06:58", at: [0.54503, 50.89072], facing: 290, frontage_m: 18, depth_m: 120, state: moving }
+      - { t: "1066-10-14T07:08", at: [0.53586, 50.89282], facing: 310, frontage_m: 18, depth_m: 120, state: moving }
+      - { t: "1066-10-14T07:18", at: [0.52832, 50.89686], facing: 305, frontage_m: 18, depth_m: 120, state: moving }
+      - { t: "1066-10-14T07:22", at: [0.52463, 50.89851], facing: 25, frontage_m: 18, depth_m: 120, state: moving }
+      - { t: "1066-10-14T07:28", at: [0.525, 50.899], facing: 305, frontage_m: 140, depth_m: 30, state: formed }
+      - { t: "1066-10-14T08:06", at: [0.525, 50.899], facing: 305, frontage_m: 140, depth_m: 30, state: moving }
       - { t: "1066-10-14T08:50", at: [0.48169, 50.9143], facing: 22, frontage_m: 250, depth_m: 4, state: formed }
+      - { t: "1066-10-14T08:56", at: [0.48169, 50.9143], facing: 22, frontage_m: 250, depth_m: 4, state: moving }
       - { t: "1066-10-14T09:00", at: [0.4819, 50.91463], facing: 22, frontage_m: 250, depth_m: 4, state: engaged, note: "Archers and crossbowmen open on the shield wall at the third hour (Poitiers p. 133; Jumièges, John of Worcester: \"ab hora diei tertia\"; B5)." }
       - { t: "1066-10-14T09:25", at: [0.4819, 50.91463], facing: 22, frontage_m: 250, depth_m: 4, state: engaged }
       - { t: "1066-10-14T09:40", at: [0.48078, 50.91288], facing: 22, frontage_m: 250, depth_m: 4, state: formed }
       - { t: "1066-10-14T10:46", at: [0.48078, 50.91288], facing: 22, frontage_m: 250, depth_m: 4, state: routed, note: "Swept away in the flight of the left (Poitiers p. 133)." }
-      - { t: "1066-10-14T10:56", at: [0.4787, 50.91167], facing: 202, frontage_m: 250, depth_m: 20, state: routed }
+      - { t: "1066-10-14T10:56", at: [0.4782, 50.91257], facing: 202, frontage_m: 150, depth_m: 20, state: routed }
+      - { t: "1066-10-14T10:59", at: [0.4782, 50.91257], facing: 22, frontage_m: 150, depth_m: 20, state: routed }
       - { t: "1066-10-14T11:10", at: [0.48078, 50.91288], facing: 22, frontage_m: 250, depth_m: 4, state: formed }
       - { t: "1066-10-14T13:15", at: [0.48089, 50.91305], facing: 22, frontage_m: 250, depth_m: 4, state: moving }
       - { t: "1066-10-14T13:25", at: [0.48185, 50.91455], facing: 22, frontage_m: 250, depth_m: 4, state: engaged, note: "Shooting again between the attacks (sketch)." }
@@ -515,7 +517,8 @@ units:
       - { t: "1066-10-14T09:45", at: [0.48244, 50.91547], facing: 22, frontage_m: 220, depth_m: 6, state: engaged }
       - { t: "1066-10-14T09:52", at: [0.48228, 50.91521], facing: 22, frontage_m: 220, depth_m: 6, state: engaged, note: "\"Qui posteriores fuere fiunt primi\": the horse come up through the foot (Poitiers p. 133; B6)." }
       - { t: "1066-10-14T10:45", at: [0.48228, 50.91521], facing: 22, frontage_m: 220, depth_m: 6, state: routed, strength: 800, note: "The Bretons, horse and foot, break and run down the slope, and most of the line gives way with them (Poitiers pp. 133-134; B7). Time an estimate." }
-      - { t: "1066-10-14T10:55", at: [0.48004, 50.91171], facing: 202, frontage_m: 260, depth_m: 20, state: routed, note: "Into the wet valley floor (Wace's \"fosse\", late; sketch)." }
+      - { t: "1066-10-14T10:55", at: [0.47998, 50.91163], facing: 202, frontage_m: 140, depth_m: 30, state: routed, note: "Into the wet valley floor (Wace's \"fosse\", late; sketch)." }
+      - { t: "1066-10-14T10:58", at: [0.47998, 50.91163], facing: 22, frontage_m: 140, depth_m: 30, state: routed }
       - { t: "1066-10-14T11:08", at: [0.48041, 50.9123], facing: 22, frontage_m: 220, depth_m: 6, state: formed, note: "Rallied once the duke has shown himself alive (B8)." }
       - { t: "1066-10-14T11:20", at: [0.48041, 50.9123], facing: 22, frontage_m: 220, depth_m: 6, state: moving }
       - { t: "1066-10-14T11:32", at: [0.48228, 50.91521], facing: 22, frontage_m: 220, depth_m: 6, state: engaged, note: "The renewed attacks of all three divisions (B11)." }
@@ -535,26 +538,27 @@ units:
     strength: 450
     commander: alan
     track:
-      - { t: "1066-10-14T05:30", at: [0.57793, 50.864], facing: 0, frontage_m: 80, depth_m: 40, state: formed, note: "The Breton horse, the left division's third line. Its leader is named only by Wace and Gaimar, both late: Alan, read by modern writers as Alan the Red (people.md)." }
-      - { t: "1066-10-14T05:44", at: [0.57793, 50.864], facing: 0, frontage_m: 80, depth_m: 40, state: moving }
-      - { t: "1066-10-14T05:50", at: [0.5852, 50.8563], facing: 320, frontage_m: 18, depth_m: 120, state: moving }
-      - { t: "1066-10-14T06:00", at: [0.57876, 50.8611], facing: 324, frontage_m: 18, depth_m: 120, state: moving }
-      - { t: "1066-10-14T06:09", at: [0.57297, 50.86621], facing: 332, frontage_m: 18, depth_m: 120, state: moving }
-      - { t: "1066-10-14T06:19", at: [0.56822, 50.87174], facing: 334, frontage_m: 18, depth_m: 120, state: moving }
-      - { t: "1066-10-14T06:29", at: [0.56381, 50.87739], facing: 333, frontage_m: 18, depth_m: 120, state: moving }
-      - { t: "1066-10-14T06:39", at: [0.55929, 50.88299], facing: 328, frontage_m: 18, depth_m: 120, state: moving }
-      - { t: "1066-10-14T06:48", at: [0.55414, 50.88827], facing: 293, frontage_m: 18, depth_m: 120, state: moving }
-      - { t: "1066-10-14T06:58", at: [0.54503, 50.89072], facing: 290, frontage_m: 18, depth_m: 120, state: moving }
-      - { t: "1066-10-14T07:08", at: [0.53586, 50.89282], facing: 310, frontage_m: 18, depth_m: 120, state: moving }
-      - { t: "1066-10-14T07:18", at: [0.52832, 50.89686], facing: 305, frontage_m: 18, depth_m: 120, state: moving }
-      - { t: "1066-10-14T07:22", at: [0.52463, 50.89851], facing: 25, frontage_m: 18, depth_m: 120, state: moving }
-      - { t: "1066-10-14T07:28", at: [0.525, 50.899], facing: 305, frontage_m: 140, depth_m: 30, state: formed }
-      - { t: "1066-10-14T08:07", at: [0.525, 50.899], facing: 305, frontage_m: 140, depth_m: 30, state: moving }
+      - { t: "1066-10-14T05:30", at: [0.57422, 50.864], facing: 0, frontage_m: 80, depth_m: 40, state: formed, note: "The Breton horse, the left division's third line. Its leader is named only by Wace and Gaimar, both late: Alan, read by modern writers as Alan the Red (people.md)." }
+      - { t: "1066-10-14T05:32", at: [0.57422, 50.864], facing: 0, frontage_m: 80, depth_m: 40, state: moving }
+      - { t: "1066-10-14T05:38", at: [0.5852, 50.8563], facing: 320, frontage_m: 18, depth_m: 120, state: moving }
+      - { t: "1066-10-14T05:48", at: [0.57876, 50.8611], facing: 324, frontage_m: 18, depth_m: 120, state: moving }
+      - { t: "1066-10-14T05:57", at: [0.57297, 50.86621], facing: 332, frontage_m: 18, depth_m: 120, state: moving }
+      - { t: "1066-10-14T06:07", at: [0.56822, 50.87174], facing: 334, frontage_m: 18, depth_m: 120, state: moving }
+      - { t: "1066-10-14T06:17", at: [0.56381, 50.87739], facing: 333, frontage_m: 18, depth_m: 120, state: moving }
+      - { t: "1066-10-14T06:27", at: [0.55929, 50.88299], facing: 328, frontage_m: 18, depth_m: 120, state: moving }
+      - { t: "1066-10-14T06:36", at: [0.55414, 50.88827], facing: 293, frontage_m: 18, depth_m: 120, state: moving }
+      - { t: "1066-10-14T06:46", at: [0.54503, 50.89072], facing: 290, frontage_m: 18, depth_m: 120, state: moving }
+      - { t: "1066-10-14T06:56", at: [0.53586, 50.89282], facing: 310, frontage_m: 18, depth_m: 120, state: moving }
+      - { t: "1066-10-14T07:06", at: [0.52832, 50.89686], facing: 305, frontage_m: 18, depth_m: 120, state: moving }
+      - { t: "1066-10-14T07:10", at: [0.52463, 50.89851], facing: 217, frontage_m: 18, depth_m: 120, state: moving }
+      - { t: "1066-10-14T07:16", at: [0.52255, 50.89679], facing: 305, frontage_m: 140, depth_m: 30, state: formed }
+      - { t: "1066-10-14T08:07", at: [0.52255, 50.89679], facing: 305, frontage_m: 140, depth_m: 30, state: moving }
       - { t: "1066-10-14T08:50", at: [0.48094, 50.91313], facing: 22, frontage_m: 220, depth_m: 11, state: formed }
       - { t: "1066-10-14T09:40", at: [0.48094, 50.91313], facing: 22, frontage_m: 220, depth_m: 11, state: moving }
       - { t: "1066-10-14T09:50", at: [0.48243, 50.91545], facing: 22, frontage_m: 220, depth_m: 11, state: engaged, note: "The knights charge the shield wall (Poitiers p. 133; B6)." }
       - { t: "1066-10-14T10:44", at: [0.48243, 50.91545], facing: 22, frontage_m: 220, depth_m: 11, state: routed, strength: 400, note: "The Breton horse turn first (Poitiers p. 133)." }
-      - { t: "1066-10-14T10:54", at: [0.47972, 50.91121], facing: 202, frontage_m: 200, depth_m: 30, state: routed }
+      - { t: "1066-10-14T10:54", at: [0.47929, 50.91055], facing: 202, frontage_m: 140, depth_m: 40, state: routed }
+      - { t: "1066-10-14T10:56", at: [0.47929, 50.91055], facing: 22, frontage_m: 140, depth_m: 40, state: routed }
       - { t: "1066-10-14T11:06", at: [0.48009, 50.9118], facing: 22, frontage_m: 220, depth_m: 11, state: formed, note: "Rallied (B8)." }
       - { t: "1066-10-14T11:20", at: [0.48009, 50.9118], facing: 22, frontage_m: 220, depth_m: 11, state: moving }
       - { t: "1066-10-14T11:32", at: [0.48243, 50.91545], facing: 22, frontage_m: 220, depth_m: 11, state: engaged }
@@ -589,6 +593,7 @@ units:
       - { t: "1066-10-14T07:34", at: [0.52623, 50.9001], facing: 305, frontage_m: 140, depth_m: 30, state: formed }
       - { t: "1066-10-14T08:10", at: [0.52623, 50.9001], facing: 305, frontage_m: 140, depth_m: 30, state: moving }
       - { t: "1066-10-14T08:50", at: [0.48532, 50.91338], facing: 22, frontage_m: 300, depth_m: 6, state: formed }
+      - { t: "1066-10-14T08:56", at: [0.48532, 50.91338], facing: 22, frontage_m: 300, depth_m: 6, state: moving }
       - { t: "1066-10-14T09:00", at: [0.48554, 50.91371], facing: 22, frontage_m: 300, depth_m: 6, state: engaged, note: "Archers and crossbowmen open on the shield wall at the third hour (Poitiers p. 133; Jumièges, John of Worcester: \"ab hora diei tertia\"; B5)." }
       - { t: "1066-10-14T09:25", at: [0.48554, 50.91371], facing: 22, frontage_m: 300, depth_m: 6, state: engaged }
       - { t: "1066-10-14T09:40", at: [0.48452, 50.91212], facing: 22, frontage_m: 300, depth_m: 6, state: formed, note: "Back through the foot as the armoured men go up (Poitiers p. 133; sketch)." }
@@ -671,9 +676,9 @@ units:
       - { t: "1066-10-14T11:06", at: [0.48236, 50.91306], facing: 22, frontage_m: 60, depth_m: 12, state: moving }
       - { t: "1066-10-14T11:20", at: [0.48663, 50.91305], facing: 15, frontage_m: 60, depth_m: 12, state: formed, note: "Back behind the centre (sketch)." }
       - { t: "1066-10-14T15:30", at: [0.48663, 50.91305], facing: 15, frontage_m: 60, depth_m: 12, state: moving }
-      - { t: "1066-10-14T15:40", at: [0.48689, 50.91405], facing: 16, frontage_m: 60, depth_m: 12, state: engaged, note: "Three horses killed under him in the day (Poitiers p. 136); the Carmen has him fight on foot and Eustace give him his horse (B13)." }
+      - { t: "1066-10-14T15:40", at: [0.48695, 50.91417], facing: 16, frontage_m: 60, depth_m: 12, state: engaged, note: "Three horses killed under him in the day (Poitiers p. 136); the Carmen has him fight on foot and Eustace give him his horse (B13)." }
       - { t: "1066-10-14T16:55", at: [0.48737, 50.91407], facing: 12, frontage_m: 60, depth_m: 12, state: engaged }
-      - { t: "1066-10-14T17:05", at: [0.48763, 50.91443], facing: 11, frontage_m: 60, depth_m: 12, state: formed, note: "At the Standard as the English break (B14-B15)." }
+      - { t: "1066-10-14T17:02", at: [0.48763, 50.91443], facing: 11, frontage_m: 60, depth_m: 12, state: formed, note: "At the Standard as the English break (B14-B15)." }
       - { t: "1066-10-14T17:40", at: [0.48763, 50.91443], facing: 11, frontage_m: 60, depth_m: 12, state: moving }
       - { t: "1066-10-14T17:52", at: [0.4818, 50.9266], facing: 340, frontage_m: 60, depth_m: 12, state: engaged, note: "At the Malfosse he will not stop: he orders Eustace back and \"invadens protrivit adversarios\" (attacking, crushed the enemy: Poitiers pp. 137-138; B16)." }
       - { t: "1066-10-14T18:05", at: [0.4818, 50.9266], facing: 340, frontage_m: 60, depth_m: 12, state: formed }
@@ -717,7 +722,7 @@ units:
       - { t: "1066-10-14T15:34", at: [0.48606, 50.91452], facing: 22, frontage_m: 220, depth_m: 12, state: engaged }
       - { t: "1066-10-14T16:55", at: [0.48606, 50.91453], facing: 22, frontage_m: 220, depth_m: 12, state: engaged }
       - { t: "1066-10-14T17:05", at: [0.48634, 50.91496], facing: 22, frontage_m: 220, depth_m: 12, state: engaged, note: "Over the crest after the fleeing English (B15)." }
-      - { t: "1066-10-14T17:12", at: [0.48655, 50.91529], facing: 340, frontage_m: 220, depth_m: 12, state: moving }
+      - { t: "1066-10-14T17:12", at: [0.48655, 50.91529], facing: 22, frontage_m: 220, depth_m: 12, state: moving }
       - { t: "1066-10-14T17:35", at: [0.484, 50.9238], facing: 345, frontage_m: 220, depth_m: 12, state: moving, note: "After the English up the isthmus past Caldbec Hill (B16; sketch)." }
       - { t: "1066-10-14T17:45", at: [0.481, 50.9272], facing: 330, frontage_m: 220, depth_m: 12, state: engaged, strength: 700, note: "Into the steep valley and the ditches, unseen in the grass and the dusk: horses and men fall in, and nobles die there (Orderic pp. 485-486, late; Poitiers p. 137; B16)." }
       - { t: "1066-10-14T18:05", at: [0.481, 50.9272], facing: 330, frontage_m: 220, depth_m: 12, state: moving }
@@ -731,22 +736,23 @@ units:
     echelon: battalion
     strength: 500
     track:
-      - { t: "1066-10-14T05:30", at: [0.57978, 50.86283], facing: 0, frontage_m: 80, depth_m: 40, state: formed, note: "The right division's archers (forces.md 4.1)." }
-      - { t: "1066-10-14T06:14", at: [0.57978, 50.86283], facing: 0, frontage_m: 80, depth_m: 40, state: moving }
-      - { t: "1066-10-14T06:20", at: [0.5852, 50.8563], facing: 320, frontage_m: 18, depth_m: 120, state: moving }
-      - { t: "1066-10-14T06:30", at: [0.57876, 50.8611], facing: 324, frontage_m: 18, depth_m: 120, state: moving }
-      - { t: "1066-10-14T06:39", at: [0.57297, 50.86621], facing: 332, frontage_m: 18, depth_m: 120, state: moving }
-      - { t: "1066-10-14T06:49", at: [0.56822, 50.87174], facing: 334, frontage_m: 18, depth_m: 120, state: moving }
-      - { t: "1066-10-14T06:59", at: [0.56381, 50.87739], facing: 333, frontage_m: 18, depth_m: 120, state: moving }
-      - { t: "1066-10-14T07:09", at: [0.55929, 50.88299], facing: 328, frontage_m: 18, depth_m: 120, state: moving }
-      - { t: "1066-10-14T07:18", at: [0.55414, 50.88827], facing: 293, frontage_m: 18, depth_m: 120, state: moving }
-      - { t: "1066-10-14T07:28", at: [0.54503, 50.89072], facing: 290, frontage_m: 18, depth_m: 120, state: moving }
-      - { t: "1066-10-14T07:38", at: [0.53586, 50.89282], facing: 310, frontage_m: 18, depth_m: 120, state: moving }
-      - { t: "1066-10-14T07:48", at: [0.52832, 50.89686], facing: 305, frontage_m: 18, depth_m: 120, state: moving }
-      - { t: "1066-10-14T07:52", at: [0.52463, 50.89851], facing: 100, frontage_m: 18, depth_m: 120, state: moving }
-      - { t: "1066-10-14T07:58", at: [0.52663, 50.89828], facing: 305, frontage_m: 140, depth_m: 30, state: formed }
-      - { t: "1066-10-14T08:12", at: [0.52663, 50.89828], facing: 305, frontage_m: 140, depth_m: 30, state: moving }
+      - { t: "1066-10-14T05:30", at: [0.57607, 50.86166], facing: 0, frontage_m: 80, depth_m: 40, state: formed, note: "The right division's archers (forces.md 4.1)." }
+      - { t: "1066-10-14T06:26", at: [0.57607, 50.86166], facing: 0, frontage_m: 80, depth_m: 40, state: moving }
+      - { t: "1066-10-14T06:32", at: [0.5852, 50.8563], facing: 320, frontage_m: 18, depth_m: 120, state: moving }
+      - { t: "1066-10-14T06:42", at: [0.57876, 50.8611], facing: 324, frontage_m: 18, depth_m: 120, state: moving }
+      - { t: "1066-10-14T06:51", at: [0.57297, 50.86621], facing: 332, frontage_m: 18, depth_m: 120, state: moving }
+      - { t: "1066-10-14T07:01", at: [0.56822, 50.87174], facing: 334, frontage_m: 18, depth_m: 120, state: moving }
+      - { t: "1066-10-14T07:11", at: [0.56381, 50.87739], facing: 333, frontage_m: 18, depth_m: 120, state: moving }
+      - { t: "1066-10-14T07:21", at: [0.55929, 50.88299], facing: 328, frontage_m: 18, depth_m: 120, state: moving }
+      - { t: "1066-10-14T07:30", at: [0.55414, 50.88827], facing: 293, frontage_m: 18, depth_m: 120, state: moving }
+      - { t: "1066-10-14T07:40", at: [0.54503, 50.89072], facing: 290, frontage_m: 18, depth_m: 120, state: moving }
+      - { t: "1066-10-14T07:50", at: [0.53586, 50.89282], facing: 310, frontage_m: 18, depth_m: 120, state: moving }
+      - { t: "1066-10-14T08:00", at: [0.52832, 50.89686], facing: 305, frontage_m: 18, depth_m: 120, state: moving }
+      - { t: "1066-10-14T08:04", at: [0.52463, 50.89851], facing: 55, frontage_m: 18, depth_m: 120, state: moving }
+      - { t: "1066-10-14T08:10", at: [0.52908, 50.90049], facing: 305, frontage_m: 140, depth_m: 30, state: formed }
+      - { t: "1066-10-14T08:14", at: [0.52908, 50.90049], facing: 305, frontage_m: 140, depth_m: 30, state: moving }
       - { t: "1066-10-14T08:50", at: [0.48966, 50.91292], facing: 357, frontage_m: 200, depth_m: 4, state: formed }
+      - { t: "1066-10-14T08:56", at: [0.48966, 50.91292], facing: 357, frontage_m: 200, depth_m: 4, state: moving }
       - { t: "1066-10-14T09:00", at: [0.48963, 50.91328], facing: 357, frontage_m: 200, depth_m: 4, state: engaged, note: "Archers and crossbowmen open on the shield wall at the third hour (Poitiers p. 133; Jumièges, John of Worcester: \"ab hora diei tertia\"; B5)." }
       - { t: "1066-10-14T09:25", at: [0.48963, 50.91328], facing: 357, frontage_m: 200, depth_m: 4, state: engaged }
       - { t: "1066-10-14T09:40", at: [0.48978, 50.91157], facing: 357, frontage_m: 200, depth_m: 4, state: formed, note: "Back through the foot as the armoured men go up (Poitiers p. 133; sketch)." }
@@ -805,21 +811,21 @@ units:
     strength: 300
     commander: eustace
     track:
-      - { t: "1066-10-14T05:30", at: [0.57607, 50.86166], facing: 0, frontage_m: 80, depth_m: 40, state: formed, note: "The horse of the right; Eustace and FitzOsbern led it by the modern scheme (Gravett), which Wace's list supports; no early source places them." }
-      - { t: "1066-10-14T06:26", at: [0.57607, 50.86166], facing: 0, frontage_m: 80, depth_m: 40, state: moving }
-      - { t: "1066-10-14T06:32", at: [0.5852, 50.8563], facing: 320, frontage_m: 18, depth_m: 120, state: moving }
-      - { t: "1066-10-14T06:42", at: [0.57876, 50.8611], facing: 324, frontage_m: 18, depth_m: 120, state: moving }
-      - { t: "1066-10-14T06:51", at: [0.57297, 50.86621], facing: 332, frontage_m: 18, depth_m: 120, state: moving }
-      - { t: "1066-10-14T07:01", at: [0.56822, 50.87174], facing: 334, frontage_m: 18, depth_m: 120, state: moving }
-      - { t: "1066-10-14T07:11", at: [0.56381, 50.87739], facing: 333, frontage_m: 18, depth_m: 120, state: moving }
-      - { t: "1066-10-14T07:21", at: [0.55929, 50.88299], facing: 328, frontage_m: 18, depth_m: 120, state: moving }
-      - { t: "1066-10-14T07:30", at: [0.55414, 50.88827], facing: 293, frontage_m: 18, depth_m: 120, state: moving }
-      - { t: "1066-10-14T07:40", at: [0.54503, 50.89072], facing: 290, frontage_m: 18, depth_m: 120, state: moving }
-      - { t: "1066-10-14T07:50", at: [0.53586, 50.89282], facing: 310, frontage_m: 18, depth_m: 120, state: moving }
-      - { t: "1066-10-14T08:00", at: [0.52832, 50.89686], facing: 305, frontage_m: 18, depth_m: 120, state: moving }
-      - { t: "1066-10-14T08:04", at: [0.52463, 50.89851], facing: 55, frontage_m: 18, depth_m: 120, state: moving }
-      - { t: "1066-10-14T08:10", at: [0.52908, 50.90049], facing: 305, frontage_m: 140, depth_m: 30, state: formed }
-      - { t: "1066-10-14T08:14", at: [0.52908, 50.90049], facing: 305, frontage_m: 140, depth_m: 30, state: moving }
+      - { t: "1066-10-14T05:30", at: [0.57978, 50.86283], facing: 0, frontage_m: 80, depth_m: 40, state: formed, note: "The horse of the right; Eustace and FitzOsbern led it by the modern scheme (Gravett), which Wace's list supports; no early source places them." }
+      - { t: "1066-10-14T06:14", at: [0.57978, 50.86283], facing: 0, frontage_m: 80, depth_m: 40, state: moving }
+      - { t: "1066-10-14T06:20", at: [0.5852, 50.8563], facing: 320, frontage_m: 18, depth_m: 120, state: moving }
+      - { t: "1066-10-14T06:30", at: [0.57876, 50.8611], facing: 324, frontage_m: 18, depth_m: 120, state: moving }
+      - { t: "1066-10-14T06:39", at: [0.57297, 50.86621], facing: 332, frontage_m: 18, depth_m: 120, state: moving }
+      - { t: "1066-10-14T06:49", at: [0.56822, 50.87174], facing: 334, frontage_m: 18, depth_m: 120, state: moving }
+      - { t: "1066-10-14T06:59", at: [0.56381, 50.87739], facing: 333, frontage_m: 18, depth_m: 120, state: moving }
+      - { t: "1066-10-14T07:09", at: [0.55929, 50.88299], facing: 328, frontage_m: 18, depth_m: 120, state: moving }
+      - { t: "1066-10-14T07:18", at: [0.55414, 50.88827], facing: 293, frontage_m: 18, depth_m: 120, state: moving }
+      - { t: "1066-10-14T07:28", at: [0.54503, 50.89072], facing: 290, frontage_m: 18, depth_m: 120, state: moving }
+      - { t: "1066-10-14T07:38", at: [0.53586, 50.89282], facing: 310, frontage_m: 18, depth_m: 120, state: moving }
+      - { t: "1066-10-14T07:48", at: [0.52832, 50.89686], facing: 305, frontage_m: 18, depth_m: 120, state: moving }
+      - { t: "1066-10-14T07:52", at: [0.52463, 50.89851], facing: 100, frontage_m: 18, depth_m: 120, state: moving }
+      - { t: "1066-10-14T07:58", at: [0.52663, 50.89828], facing: 305, frontage_m: 140, depth_m: 30, state: formed }
+      - { t: "1066-10-14T08:13", at: [0.52663, 50.89828], facing: 305, frontage_m: 140, depth_m: 30, state: moving }
       - { t: "1066-10-14T08:50", at: [0.48977, 50.91166], facing: 357, frontage_m: 140, depth_m: 10, state: formed }
       - { t: "1066-10-14T09:40", at: [0.48977, 50.91166], facing: 357, frontage_m: 140, depth_m: 10, state: moving }
       - { t: "1066-10-14T09:50", at: [0.48956, 50.91416], facing: 357, frontage_m: 140, depth_m: 10, state: engaged, note: "The knights charge the shield wall (Poitiers p. 133; B6)." }
@@ -1122,7 +1128,7 @@ people:
       - { t: "1066-10-14T05:30", kind: action, text: "Hears mass and takes communion; hangs round his neck the relics on which Harold had sworn (Poitiers p. 131; B1)." }
       - { t: "1066-10-14T07:50", kind: action, text: "At Hechelande he puts on his hauberk, which is handed to him back to front, and laughs off the omen (Wace, late); Vital brings word of the English (Tapestry; B2).", at: [0.52418, 50.89607] }
       - { t: "1066-10-14T10:54", kind: action, text: "The rumour runs that he is dead. He rides across the fugitives with his helmet pushed back: \"Look at me. I live, and with God's help I shall win\" (Poitiers p. 134; Tapestry scene 55; B8).", at: [0.48236, 50.91306] }
-      - { t: "1066-10-14T15:45", kind: action, text: "Three horses are killed under him in the day (Poitiers p. 136); the Carmen has Gyrth spear one and the son of Helloc another, and Eustace give him his own (B13).", at: [0.48692, 50.91405] }
+      - { t: "1066-10-14T15:45", kind: action, text: "Three horses are killed under him in the day (Poitiers p. 136); the Carmen has Gyrth spear one and the son of Helloc another, and Eustace give him his own (B13).", at: [0.48697, 50.91416] }
       - { t: "1066-10-14T17:52", kind: action, text: "At the Malfosse he orders Eustace back and leads the attack that scatters the rallied English (Poitiers pp. 137-138; B16).", at: [0.4818, 50.9266] }
   - id: odo
     name: "Odo, bishop of Bayeux"
